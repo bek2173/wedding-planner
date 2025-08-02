@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --rose-gold: #e8b4a0;
+  --champagne: #f7e7ce;
+  --blush: #faf0e6;
+  --sage: #9caf88;
+  --charcoal: #2c2c2c;
+}
+
+@layer base {
+  body {
+    @apply bg-gradient-to-br from-rose-50 to-pink-50 text-gray-800;
+  }
+}
+
+@layer components {
+  .elegant-gradient {
+    background: linear-gradient(135deg, #fdf2f8 0%, #fce7f3 50%, #f3e8ff 100%);
+  }
+
+  .rose-gold-gradient {
+    background: linear-gradient(135deg, #e8b4a0 0%, #d4a574 100%);
+  }
+
+  .glass-effect {
+    @apply bg-white/80 backdrop-blur-sm border border-white/20;
+  }
+}
